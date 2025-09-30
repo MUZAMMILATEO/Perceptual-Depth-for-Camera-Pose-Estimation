@@ -1,0 +1,12 @@
+output/
+DepthCamera_2025-09-24-14-07-09.json
+DepthCapture_2025-09-24-14-07-09.png
+mkRead.txt
+output_point_cloud.ply
+output_point_cloud_with_highlights.ply
+output_point_cloud_with_points.ply
+RenderOption_2024-12-04-00-40-40.json
+ScreenCamera_2024-12-04-00-40-40.json
+ScreenCapture_2024-12-04-00-40-40.png
+tool_based_measure_setup.md
+Unit_Info.docx
